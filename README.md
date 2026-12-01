@@ -51,6 +51,12 @@ Heavy tools like `nmap` or `arp-scan` require root privileges, external C librar
 
 ## Installation
 
+### Prebuilt binary
+
+Download the archive for your OS and architecture from the
+[latest release](https://github.com/Emil-02/netboy/releases/latest), extract it, and put
+`netboy` on your `PATH`. Every release lists SHA-256 sums in `checksums.txt`.
+
 ### Via Go Install
 
 ```sh
