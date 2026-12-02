@@ -12,6 +12,8 @@
 
 > **Using an AI coding agent?** Install [`jaga-skill`](https://github.com/Emil-02/jaga/tree/main/skills/jaga-skill) with `npx jaga-skill init` — a gate that stops the agent before commit/deploy when secrets or personal data are detected.
 
+> Part of [amboyy-tools](https://emil-02.github.io/amboyy-tools/): small open-source tools to check your code, apps, and network before you ship.
+
 ```console
 $ netboy scan
 netboy scan — 192.168.1.0/24
@@ -56,6 +58,12 @@ Heavy tools like `nmap` or `arp-scan` require root privileges, external C librar
 Download the archive for your OS and architecture from the
 [latest release](https://github.com/Emil-02/netboy/releases/latest), extract it, and put
 `netboy` on your `PATH`. Every release lists SHA-256 sums in `checksums.txt`.
+
+### Via Homebrew
+
+```sh
+brew install emil-02/tap/netboy
+```
 
 ### Via Go Install
 

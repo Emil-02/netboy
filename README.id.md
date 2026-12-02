@@ -9,6 +9,8 @@
 
 > **Menggunakan AI coding agent?** Pasang [`jaga-skill`](https://github.com/Emil-02/jaga/tree/main/skills/jaga-skill) dengan `npx jaga-skill init` — gerbang pengaman yang menghentikan agen AI sebelum melakukan commit/deploy saat terdeteksi kredensial rahasia atau data pribadi.
 
+> Bagian dari [amboyy-tools](https://emil-02.github.io/amboyy-tools/): kumpulan tool open source untuk memeriksa kode, aplikasi, dan jaringan sebelum dirilis.
+
 ```console
 $ netboy scan
 netboy scan — 192.168.1.0/24
@@ -47,6 +49,12 @@ Scanner konvensional seperti `nmap` membutuhkan akses root, dependensi C (`libpc
 | `netboy version` | Menampilkan versi aplikasi |
 
 ## Instalasi
+
+### Menggunakan Homebrew (macOS/Linux)
+
+```sh
+brew install emil-02/tap/netboy
+```
 
 ### Menggunakan Go Install
 
